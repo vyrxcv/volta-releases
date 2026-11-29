@@ -1,1 +1,1 @@
-{"revoked_keys":"VISL-241D-E3Z7-69N9-2CS9","revoked_hwids":"","ts":20786}
+{"type": "remote_config","version": "1.0.6","notes": "Nowy silnik renderowania 120Hz + klasyfikacja powiadomień Discord i Zapory Windows.","url": "https://github.com/vyrxcv/volta-releases/releases/download/v1.0.6/VoltaIsland.exe","force_update": false,"maintenance": false,"in_app_msg": "Jebac zydow","music": false,"notifications": true,"shelf": true,"clipboard": true,"phone_qr": true,"studio_audio": true,"revoked_keys": ""}
