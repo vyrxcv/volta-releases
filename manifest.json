@@ -1,1 +1,1 @@
-{"revoked_keys":"","revoked_hwids":"","ts":20786}
+{"type": "remote_config","version": "1.0.5","notes": "Nowy silnik renderowania 120Hz + klasyfikacja powiadomień Discord i Zapory Windows.","url": "https://github.com/vyrxcv/volta-releases/releases/download/v1.0.5/VoltaIsland.exe","force_update": false,"maintenance": false,"in_app_msg": "Okej","music": true,"notifications": true,"shelf": true,"clipboard": true,"phone_qr": true,"studio_audio": true,"revoked_keys": ""}
